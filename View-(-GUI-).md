@@ -1,0 +1,1 @@
+all the table and their fields must have a valid presentation defined i.e how many column's to be displayed on UI, in which order , format (long timestamp , date format, number to string or number only ) etc
